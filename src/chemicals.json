@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Chlorine",
+    "cas": "7782-50-5",
+    "molecularWeight": 70.906,
+    "density": 2.994,
+    "vaporPressure": 583,
+    "toxicity": {
+      "idlh": 10,
+      "aeGL1": 0.5,
+      "aeGL2": 2,
+      "aeGL3": 20
+    }
+  },
+  {
+    "name": "Ammonia",
+    "cas": "7664-41-7",
+    "molecularWeight": 17.031,
+    "density": 0.769,
+    "vaporPressure": 857,
+    "toxicity": {
+      "idlh": 300,
+      "aeGL1": 30,
+      "aeGL2": 160,
+      "aeGL3": 1100
+    }
+  },
+  {
+    "name": "Sulfur Dioxide",
+    "cas": "7446-09-5",
+    "molecularWeight": 64.066,
+    "density": 2.926,
+    "vaporPressure": 3000,
+    "toxicity": {
+      "idlh": 100,
+      "aeGL1": 0.2,
+      "aeGL2": 0.75,
+      "aeGL3": 30
+    }
+  }
+]

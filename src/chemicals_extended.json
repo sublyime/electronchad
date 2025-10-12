@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Chlorine",
+    "cas": "7782-50-5",
+    "molecularWeight": 70.906,
+    "density": 2.994,
+    "vaporPressure": 583,
+    "boilingPoint": -34.04,
+    "freezingPoint": -101.5,
+    "criticalTemperature": 144.0,
+    "criticalPressure": 77.1,
+    "flammabilityLimits": { "lower": 4, "upper": 100 },
+    "toxicity": {
+      "idlh": 10,
+      "aeGL1": 0.5,
+      "aeGL2": 2,
+      "aeGL3": 20,
+      "erpg1": 1,
+      "erpg2": 3,
+      "erpg3": 20
+    }
+  },
+  {
+    "name": "Ammonia",
+    "cas": "7664-41-7",
+    "molecularWeight": 17.031,
+    "density": 0.769,
+    "vaporPressure": 857,
+    "boilingPoint": -33.34,
+    "freezingPoint": -77.73,
+    "criticalTemperature": 132.4,
+    "criticalPressure": 112.8,
+    "flammabilityLimits": { "lower": 15, "upper": 28 },
+    "toxicity": {
+      "idlh": 300,
+      "aeGL1": 30,
+      "aeGL2": 160,
+      "aeGL3": 1100,
+      "erpg1": 25,
+      "erpg2": 150,
+      "erpg3": 750
+    }
+  },
+  {
+    "name": "Sulfur Dioxide",
+    "cas": "7446-09-5",
+    "molecularWeight": 64.066,
+    "density": 2.926,
+    "vaporPressure": 3000,
+    "boilingPoint": -10.0,
+    "freezingPoint": -72.7,
+    "criticalTemperature": 430.7,
+    "criticalPressure": 78.8,
+    "flammabilityLimits": { "lower": null, "upper": null },
+    "toxicity": {
+      "idlh": 100,
+      "aeGL1": 0.2,
+      "aeGL2": 0.75,
+      "aeGL3": 30,
+      "erpg1": 1,
+      "erpg2": 3,
+      "erpg3": 15
+    }
+  },
+  {
+    "name": "Hydrochloric Acid",
+    "cas": "7647-01-0",
+    "molecularWeight": 36.46,
+    "density": 1.19,
+    "vaporPressure": 40,
+    "boilingPoint": 110,
+    "freezingPoint": -27.32,
+    "criticalTemperature": 374.2,
+    "criticalPressure": 83.0,
+    "flammabilityLimits": { "lower": null, "upper": null },
+    "toxicity": {
+      "idlh": 50,
+      "aeGL1": 1.8,
+      "aeGL2": 22,
+      "aeGL3": 100,
+      "erpg1": 2,
+      "erpg2": 20,
+      "erpg3": 50
+    }
+  },
+  {
+    "name": "Nitric Acid",
+    "cas": "7697-37-2",
+    "molecularWeight": 63.01,
+    "density": 1.51,
+    "vaporPressure": 49,
+    "boilingPoint": 83,
+    "freezingPoint": -42,
+    "criticalTemperature": 430.7,
+    "criticalPressure": 78.8,
+    "flammabilityLimits": { "lower": null, "upper": null },
+    "toxicity": {
+      "idlh": 25,
+      "aeGL1": 0.5,
+      "aeGL2": 2,
+      "aeGL3": 10,
+      "erpg1": 2,
+      "erpg2": 10,
+      "erpg3": 25
+    }
+  }
+]
